@@ -16,15 +16,11 @@ Returns:
 """
 
 def rotate_array(nums: list[int], k: int) -> list[int]:
-    """
-    Rotate Array.
-
-    Args:
-        nums (list[int]): List of integers (0-indexed)
-        k (int): Number of steps to rotate
-
-    Returns:
-        list[int]: Rotated array
-    """
-    # TODO: implement
-    pass
+    n = len(nums)
+    if n == 0:
+        return nums
+    k = k % n
+    last = nums[n-k:]
+    first = nums[:n-k]
+    result = last + first
+    return result
