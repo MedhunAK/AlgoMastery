@@ -16,17 +16,16 @@ Args:
 Returns:
     list[int]: Indices of the two numbers
 """
+def two_sum(nums,target):
+    for i in range(len(nums)):
+        for j in range(i+1,len(nums)):
+            if nums[i]+nums[j]==target:
+                return [i,j]
+    return [-1, -1]
 
-def two_sum(nums: list[int], target: int) -> list[int]:
-    """
-    Two Sum.
+nums=[2, 7, 11, 15]
+target= 9
 
-    Args:
-        nums (list[int]): List of integers (0-indexed)
-        target (int): Target sum
+result=Two_sum(nums,target)
+print("Result: ",result)
 
-    Returns:
-        list[int]: Indices of the two numbers
-    """
-    # TODO: implement
-    pass
