@@ -23,4 +23,12 @@ def merge_k_sorted_lists(lists: list[list[int]]) -> list[int]:
     Returns:
         list[int]: Merged sorted list
     """
-    pass
+    # TODO: implement
+    result = []
+    
+    for x in range(len(lists)):
+        result.extend(lists[x])
+
+    result.sort()
+
+    return result
