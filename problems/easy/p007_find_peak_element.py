@@ -25,4 +25,6 @@ def find_peak_element(nums: list[int]) -> int:
         int: Index of a peak element
     """
     # TODO: implement
-    pass
+    x=max(nums)
+    m=nums.index(x)
+    return m
