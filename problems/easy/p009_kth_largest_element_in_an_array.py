@@ -27,4 +27,11 @@ def kth_largest_element_in_an_array(nums: list[int], k: int) -> int:
         int: The kth largest element
     """
     # TODO: implement
-    pass
+    lg=[]
+    for i in range(k):
+        max_num=max(nums)
+        lg.append(max_num)
+        nums.remove(max_num)
+
+    return lg[-1]
+
