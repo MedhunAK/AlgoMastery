@@ -24,5 +24,4 @@ def trapping_rain_water(height: list[int]) -> int:
     Returns:
         int: Total units of trapped water
     """
-    # TODO: implement
     pass
