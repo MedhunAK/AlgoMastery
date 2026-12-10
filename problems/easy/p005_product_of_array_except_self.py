@@ -25,8 +25,14 @@ def product_of_array_except_self(nums: list[int]) -> list[int]:
         list[int]: Product of array except self
     """
     # TODO: implement
-    """result=[]
-    for i in nums:
-     result.append(sum(list[(lambda a: a for x in nums if i !=nums[x]]))"""
-    pass
+    result=[]
+    for i in range(0,len(nums),1):
+        sum=1
+        for j in range(0,len(nums),1):
+            if i is not j:
+                sum*=nums[j]
+        result.append(sum)
+    return result
+        
+
 
